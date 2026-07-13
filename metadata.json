@@ -1,0 +1,6 @@
+{
+  "name": "Ana Anthu",
+  "description": "An offline-first mHealth solution to prevent child malnutrition in Malawi with growth tracking and AI nutritional chatbot guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
